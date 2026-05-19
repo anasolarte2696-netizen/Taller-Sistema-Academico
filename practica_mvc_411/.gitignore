@@ -1,0 +1,13 @@
+*.class
+/bin/
+/build/
+/target/
+/out/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.DS_Store
+Thumbs.db
+*.log
